@@ -4,12 +4,14 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --index: #ff6512;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
     --background: #0a0a0a;
     --foreground: #ededed;
+    --index: #ff6512;
   }
 }
 

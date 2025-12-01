@@ -12,7 +12,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "2025 IDWEEK",
+  title: "東海大第35th工設週",
   description: "2025 東海大第35屆工設週 敬請期待!!",
 };
 
