@@ -33,6 +33,7 @@
   display: flex;
   justify-content: center;
   z-index: 20;
+  user-select: none;
 }
 
 .logoContainer {
@@ -81,6 +82,7 @@
   display: flex;
   align-items: center;
   gap: 8px;
+  user-select: none;
 }
 
 .button:hover {

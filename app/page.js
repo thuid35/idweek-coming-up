@@ -12,6 +12,7 @@ export default function Home() {
           fill
           className={styles.backgroundImage}
           priority
+          draggable={false}
         />
       </div>
       {/* Logo Container - Top Center */}
@@ -23,6 +24,7 @@ export default function Home() {
             fill
             className={styles.logoImage}
             priority
+            draggable={false}
           />
         </div>
       </div>
